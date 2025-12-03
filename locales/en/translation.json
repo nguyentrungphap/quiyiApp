@@ -1,0 +1,12 @@
+{
+  "welcome": "Welcome",
+  "home": "Home",
+  "explore": "Explore",
+  "settings": "Settings",
+  "language": "Language",
+  "changeLanguage": "Change Language",
+  "currentLanguage": "English",
+  "hello": "Hello!",
+  "description": "This is a multilingual app powered by i18next",
+  "tapToChange": "Tap the button below to change language"
+}

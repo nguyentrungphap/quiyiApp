@@ -1,0 +1,12 @@
+{
+  "welcome": "Chào mừng",
+  "home": "Trang chủ",
+  "explore": "Khám phá",
+  "settings": "Cài đặt",
+  "language": "Ngôn ngữ",
+  "changeLanguage": "Đổi ngôn ngữ",
+  "currentLanguage": "Tiếng Việt",
+  "hello": "Xin chào!",
+  "description": "Đây là ứng dụng hỗ trợ đa ngôn ngữ với i18next",
+  "tapToChange": "Nhấn nút bên dưới để thay đổi ngôn ngữ"
+}
